@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jp-cn-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Japanese Corporate Number documentation against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+jp-cn-validation-claim-audit = "jp_cn_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/jp-cn-validation-claim-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
